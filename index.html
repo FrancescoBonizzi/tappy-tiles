@@ -72,10 +72,58 @@
         "isAccessibleForFree": true
       }
     </script>
+    <style>
+      /* Startup loader: same background as the start menu (bg-gray-900), bar in the theme orange. */
+      .avvio {
+        position: fixed;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 24px;
+        background: #111827;
+      }
+      .avvio__logo {
+        width: 96px;
+        height: 96px;
+        object-fit: cover;
+        border-radius: 20px;
+      }
+      .avvio__barra {
+        width: 160px;
+        height: 6px;
+        border-radius: 3px;
+        overflow: hidden;
+        background: rgb(255 255 255 / 0.2);
+      }
+      .avvio__barra span {
+        display: block;
+        width: 40%;
+        height: 100%;
+        border-radius: 3px;
+        background: #f97316;
+        animation: avvio-scorri 1.1s ease-in-out infinite;
+      }
+      @keyframes avvio-scorri {
+        from { transform: translateX(-100%); }
+        to { transform: translateX(250%); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .avvio__barra span { width: 100%; animation: none; opacity: 0.5; }
+      }
+    </style>
   </head>
 
   <body class="h-screen w-screen overflow-hidden">
-    <div id="root"></div>
+    <!-- Shown while the script downloads; React's first render replaces it. Styled here because
+         index.css arrives with the script. -->
+    <div id="root">
+      <div class="avvio">
+        <img class="avvio__logo" src="./tappy-tiles-logo.jpg" alt="" width="96" height="96" />
+        <div class="avvio__barra" role="progressbar" aria-label="Caricamento"><span></span></div>
+      </div>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
