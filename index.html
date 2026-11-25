@@ -2,7 +2,7 @@
 <html lang="it">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/jpeg" href="./tappy-tiles-logo.jpg" />
+    <link rel="icon" type="image/jpeg" href="/tappy-tiles-logo.jpg" />
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover"
@@ -73,7 +73,8 @@
       }
     </script>
     <style>
-      /* Startup loader: same background as the start menu (bg-gray-900), bar in the theme orange. */
+      /* Caricamento iniziale: stile qui perché in sviluppo index.css arriva con lo script. Fondo come il menu
+         (bg-gray-900), barra nell'arancione del tema. */
       .avvio {
         position: fixed;
         inset: 0;
@@ -109,18 +110,21 @@
         from { transform: translateX(-100%); }
         to { transform: translateX(250%); }
       }
+      @keyframes avvio-pulsa {
+        from { opacity: 0.3; }
+        to { opacity: 0.9; }
+      }
       @media (prefers-reduced-motion: reduce) {
-        .avvio__barra span { width: 100%; animation: none; opacity: 0.5; }
+        .avvio__barra span { width: 100%; animation: avvio-pulsa 1.6s ease-in-out infinite alternate; }
       }
     </style>
   </head>
 
   <body class="h-screen w-screen overflow-hidden">
-    <!-- Shown while the script downloads; React's first render replaces it. Styled here because
-         index.css arrives with the script. -->
+    <!-- Visibile mentre scarica lo script; il primo render di React lo sostituisce. -->
     <div id="root">
       <div class="avvio">
-        <img class="avvio__logo" src="./tappy-tiles-logo.jpg" alt="" width="96" height="96" />
+        <img class="avvio__logo" src="/tappy-tiles-logo.jpg" alt="" width="96" height="96" />
         <div class="avvio__barra" role="progressbar" aria-label="Caricamento"><span></span></div>
       </div>
     </div>
