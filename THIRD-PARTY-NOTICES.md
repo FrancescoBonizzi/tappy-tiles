@@ -14,6 +14,6 @@ La licenza MIT in [`LICENSE`](LICENSE) copre il codice di questo repository, non
 
 ## Chewy
 
-- File: `src/assets/fonts/Chewy-latin.woff2`
+- File: `public/assets/fonts/Chewy-latin.woff2`
 - Autore: Font Diner, Inc DBA Sideshow
-- Licenza: Apache License 2.0, testo in [`LICENSE-chewy.txt`](src/assets/fonts/LICENSE-chewy.txt)
+- Licenza: Apache License 2.0, testo in [`LICENSE-chewy.txt`](public/assets/fonts/LICENSE-chewy.txt)

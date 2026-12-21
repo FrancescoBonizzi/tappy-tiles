@@ -2,7 +2,7 @@
 
 @font-face {
     font-family: "Chewy";
-    src: url("./assets/fonts/Chewy-latin.woff2") format("woff2");
+    src: url("/assets/fonts/Chewy-latin.woff2") format("woff2");
     font-weight: 400;
     font-display: swap;
 }
