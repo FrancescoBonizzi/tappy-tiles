@@ -1,5 +1,11 @@
-@import url('https://fonts.googleapis.com/css2?family=Chewy&display=swap');
 @import "tailwindcss";
+
+@font-face {
+    font-family: "Chewy";
+    src: url("/assets/fonts/Chewy-latin.woff2") format("woff2");
+    font-weight: 400;
+    font-display: swap;
+}
 
 @theme {
     --font-playful: "Chewy", "sans-serif";
