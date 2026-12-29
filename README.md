@@ -30,3 +30,5 @@ Il gioco risponde su `http://localhost:5173/tappy-tiles-play/`: il percorso coin
 ## Licenza
 
 Il codice è rilasciato sotto [licenza MIT](LICENSE). Le immagini delle tessere, i suoni e il font Chewy ne restano fuori: vedi [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md).
+
+Questo è un progetto personale e non accetto contributi. Il codice è qui perché chiunque possa prenderlo e proseguire per conto suo: fai pure un fork.
